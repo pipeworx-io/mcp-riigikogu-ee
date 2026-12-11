@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-riigikogu-ee",
+  "version": "0.1.0",
+  "description": "Riigikogu pack. Members, factions and roll-call votes of the Riigikogu, the Estonian parliament.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-riigikogu-ee": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "riigikogu-ee"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-riigikogu-ee.git"
+  },
+  "mcpName": "io.github.pipeworx-io/riigikogu-ee",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "riigikogu-ee",
+    "gatewaySlug": "riigikogu-ee",
+    "sourceHash": "v1-f7cbe6b2047bd5dc692c5f7309da9249184c2f3357c0734ccbbab6a03d06df02",
+    "sourceCommit": "abe760c740667367ada0e70692a0690f8ef79304"
+  }
+}

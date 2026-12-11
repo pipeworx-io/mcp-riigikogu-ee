@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pipeworx-io/riigikogu-ee",
+  "title": "Riigikogu Ee",
+  "description": "Riigikogu pack. Members, factions and roll-call votes of the Riigikogu, the Estonian parliament.",
+  "version": "0.1.0",
+  "websiteUrl": "https://pipeworx.io/packs/riigikogu-ee",
+  "repository": {
+    "url": "https://github.com/pipeworx-io/mcp-riigikogu-ee",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gateway.pipeworx.io/riigikogu-ee/mcp"
+    }
+  ]
+}
